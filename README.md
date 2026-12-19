@@ -11,6 +11,16 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.40a (M1)
+- **New Features**:
+  - Making an evolution for the first time shows a banner with its name and the weapon and passive it takes
+  - On a phone, your friend's health bar and items in online co-op are smaller and closer to the corner of the screen
+  - The Hunter's and the Shade's heads are smaller, and the Hunter's hood is redrawn without its point
+  - Runs pay about 30% less mastery XP. What you already earned stays yours
+  - Enemies, elites and bosses pay about 30% fewer coins. Time, waves, wins, chests and the treasure ghoul pay as before
+- **Bug Fixes**:
+  - On a phone, banners no longer cover the run's timer
+
 ### Version 0.5.39a (M1)
 - **New Features**:
   - Evolutions are recipes to discover: level-up cards and the pause screen say Unknown recipe until you have made that evolution once, in any run
