@@ -11,7 +11,32 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
-### Version 0.5.36a
+### Version 0.5.38a (M1)
+- **New Features**:
+  - Moon shards, a new rare currency: earn them by winning on Normal or Hard, from the hardest achievements and from daily rewards
+  - Skins are bought with moon shards only, no longer with coins
+  - Daily reward: claim something on each of seven days in a row. Every week is a new mix of coins, moon shards and two throwables, and missing a day starts a new one
+  - The Blood Witch's mastery weapon is now the Blood Orb, which drags enemies along, hurts them and bursts. It evolves into the Crimson Eclipse and replaces the Briar Staff
+  - The MASTERY screen says what each weapon and special does, locked ones too
+  - The main menu's smaller buttons are round icons that show their names when you point at them
+  - SKIP on the level-up screen says how much it heals
+  - PATCH NOTES shows which milestone each version belongs to
+  - Many icons are redrawn, including Whirlwind, Blood Moon, Arrow Storm and Frost Bomb
+- **Bug Fixes**:
+  - Fan of Knives and Heartseeker no longer fly through enemies without hitting them when the game runs slowly
+  - The game no longer fails to save when another program is using the save file
+  - Round buttons are no longer cut off at the bottom
+  - A long boss name or coin breakdown fits on the win screen
+  - The wave label and the item details in pause are laid out properly
+  - Buttons, cards and bars line up across the menus, the options and the end screens
+  - The coin count stays readable in front of the moon
+  - A few words in the shop are no longer left in English in other languages, and numbers are written the way your language writes them
+
+### Version 0.5.37a (M1)
+- **Bug Fixes**:
+  - The blood on the BLOODFALLEN logo runs out of the letters instead of looking cut off underneath them
+
+### Version 0.5.36a (M1)
 - **New Features**:
   - Tapping something you can't use yet tells you why in a short note in the middle of the screen: a locked level, hero, difficulty or mastery weapon or special, a buy you don't have the coins for, a banish or reroll with none left, and a lobby choice that is the host's
   - The note for a locked HARD is now text alone with an outline, stays for three seconds and rises less
@@ -19,7 +44,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - HARD's padlock sits right after the word instead of in the button's corner
   - On the MASTERY screen, the padlocks sit in the middle of the weapon and special icons they lock
 
-### Version 0.5.35a
+### Version 0.5.35a (M1)
 - **New Features**:
   - Each level-up card has a BANISH button: up to 3 times a run, it takes that weapon or passive out of your offers for the rest of the run and deals a new card in its place
   - SKIP on the level-up screen takes no card and heals a quarter of your max health instead
@@ -30,7 +55,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - Heroes, skins and achievements you have not looked at yet carry a NEW tag, and PLAY, SHOP and ACHIEVEMENTS show a badge while any are waiting
   - Your progress is kept in one save file, and your old progress moves into it the first time you start this version
 
-### Version 0.5.34a
+### Version 0.5.34a (M1)
 - **New Features**:
   - The hero quests are longer: 3,000 Warhammer kills open the Juggernaut, 6,000 Throwing Daggers kills the Shade and 9,000 Hex Flask kills the Blood Witch. Kills you already have still count
   - FPS in OPTIONS is now 30, 60 or 120. Until you pick one it follows your screen: 60 on a 60 Hz screen, 120 on anything faster
@@ -38,14 +63,14 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - On the ACHIEVEMENTS screen, a description that takes two lines no longer runs over its title
   - OPTIONS no longer shows 60 FPS twice on a 60 Hz screen
 
-### Version 0.5.33a
+### Version 0.5.33a (M1)
 - **New Features**:
   - Bloodfallen is now made by Codevival: the game opens on the Codevival logo, and updates come from Codevival's page
   - On Windows and Linux, your coins, upgrades, mastery, settings and runs carry over from earlier versions on the first launch
 - **Known Issues**:
   - On Android, this version installs as a new app beside the old one rather than updating it, and starts without the old one's progress. Uninstall the old Bloodfallen once you have this one
 
-### Version 0.5.32a
+### Version 0.5.32a (M1)
 - **New Features**:
   - Bosses are tougher and never stand still: they have more health, walk faster, circle you between attacks and attack more often, drawing their attacks in a shuffled order
   - Three new boss attacks: a leap onto a marked ring, a quake of rings bursting in a line, and a barrage of orb fans
@@ -66,7 +91,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online, this version's changes were tested in the editor only, not yet between two machines
 
-### Version 0.5.31a
+### Version 0.5.31a (M1)
 - **New Features**:
   - Online, player 2 sees the run sooner and more smoothly: the game sends 30 updates a second instead of 20
   - Online, an enemy flashes the moment player 2's own arrow or dagger reaches it on their screen
@@ -78,11 +103,11 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online, this version's changes for player 2 were tested in the editor only, not yet between two machines
 
-### Version 0.5.30a
+### Version 0.5.30a (M1)
 - **Bug Fixes**:
   - The game opens on the Unity and Lilium Legacy Games logos again, straight into the main menu; the new splash and loading screen from 0.5.29a are gone for now
 
-### Version 0.5.29a
+### Version 0.5.29a (M1)
 - **New Features**:
   - Every level can be played on Easy, Normal or Hard: Easy makes enemies weaker and pays fewer coins, Hard makes them tougher and pays more, and the crowd is the same size on all three
   - Winning a level on Normal or Hard in both Survival and Waves opens the next level and that level's Hard
@@ -99,7 +124,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online, player 2's tide and beam were checked in the editor only, not yet between two machines
 
-### Version 0.5.28a
+### Version 0.5.28a (M1)
 - **New Features**:
   - Online, a hit on player 2 lands only if the enemy or bullet reached them on their own screen
   - Online, coins and crystals near player 2 fly to them at once, without waiting for the host
@@ -112,7 +137,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online, the smoother playback for player 2 was tested in the editor only, not yet between two machines
 
-### Version 0.5.27a
+### Version 0.5.27a (M1)
 - **New Features**:
   - Online, each run's report says how the connection did, and why it closed if it dropped, so lag can be looked into
 - **Bug Fixes**:
@@ -124,7 +149,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online, the new way the host's run reaches player 2 was tested on one PC only, not yet between two machines
 
-### Version 0.5.26a
+### Version 0.5.26a (M1)
 - **New Features**:
   - Online, the boss and mini bosses arrive above either player at random
   - Online, player 2's own arrows and daggers leave from their hero as they see it, not from where it was a moment ago
@@ -137,7 +162,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online, player 2's arrows starting from their hero and the cleanup of far-off things were tested on one PC only, not yet between two machines
 
-### Version 0.5.25a
+### Version 0.5.25a (M1)
 - **New Features**:
   - Online, player 2 now sees the boss's health bar, the event and treasure ghoul banners, the Blood Moon's red sky and a stampede's warning arrows
   - Online, in Waves mode player 2's screen shows the wave, its bar and its banners as the host's does
@@ -152,7 +177,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online, the smoother view for player 2 and the resending of the whole run were tested on one PC only, not yet between two machines
 
-### Version 0.5.24a
+### Version 0.5.24a (M1)
 - **New Features**:
   - Online, a loading screen shows from START until both players have the run loaded, and the run then starts for both at once
   - The main menu's buttons are bigger again
@@ -161,7 +186,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - Online, enemies no longer appear right next to player 2: they come in from outside both players' screens
   - Online, the game no longer stands still for a second or two as the run starts
 
-### Version 0.5.23a
+### Version 0.5.23a (M1)
 - **New Features**:
   - A COPY button beside the lobby code, to paste it into a chat with your friend
   - OPTIONS on the main menu is now a gear in the top-left corner
@@ -170,7 +195,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - Online, player 2's clock counts every second instead of slowing down and skipping
   - Online, each player sees their own health bar in red and their friend's in blue
 
-### Version 0.5.22a
+### Version 0.5.22a (M1)
 - **New Features**:
   - Online co-op now works between players on different networks: the code is held by Epic Online Services, and the game connects through Epic's relay when the two can't reach each other directly
   - Clearer messages when joining fails: a code that finds no run, a host whose game doesn't answer, or no connection to the online service
@@ -182,7 +207,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Known Issues**:
   - Online play between a PC and a phone hasn't been tried yet
 
-### Version 0.5.21a
+### Version 0.5.21a (M1)
 - **New Features**:
   - Online co-op: MULTIPLAYER on the main menu lets one player host a run and give a friend a six-letter code to join it
   - In the online lobby each player picks and locks in their own hero, and the host picks the level and mode
@@ -196,7 +221,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - Online co-op only works with both players on the same network for now
   - The paid revive isn't offered in an online run yet
 
-### Version 0.5.20a
+### Version 0.5.20a (M1)
 - **New Features**:
   - Catching the treasure ghoul shows a banner with the coins it dropped, and it bursts into more gold
 - **Bug Fixes**:
@@ -207,7 +232,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - A boss or mini boss charging near the palisade stops at it instead of running out of the map
   - Each level's drifting particles fall under the enemies and the heroes, and over the breakables and the scenery
 
-### Version 0.5.19a
+### Version 0.5.19a (M1)
 - **New Features**:
   - A fourth level, the Frostbound Abbey: a snowed mountain abbey with its own music, howling wind and creatures of the snow
   - In the abbey the Frost Monk lobs an urn and the Yeti leaps, both onto a ring shown on the ground first, and the Rimewalker leaves rime behind it
@@ -215,11 +240,11 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - Every level has a few particles drifting in the air and a glow around its flames
   - Breakables wear a touch of their level's weather
 
-### Version 0.5.18a
+### Version 0.5.18a (M1)
 - **New Features**:
   - The game is back in 2D: the camera looks straight down again, and heroes and enemies face left and right as they did before 0.5.17a
 
-### Version 0.5.17a
+### Version 0.5.17a (M1)
 - **New Features**:
   - The game is shown in 2.5D: the camera leans back, and heroes, enemies, bosses and each level's stones, trees and buildings stand up off the ground
   - Heroes and enemies turn to face where they go, drawn from every side: their faces walking towards you, their backs walking away, and the ways between
@@ -227,7 +252,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Bug Fixes**:
   - The Magnet's crystals no longer open the level-up screen once for each level while they fly in: the levels wait until every crystal has landed, then come one after another
 
-### Version 0.5.16a
+### Version 0.5.16a (M1)
 - **New Features**:
   - A boss or mini boss that walks out of view is shown at the edge of the screen by its face, with its health as a ring around it, like the treasure ghoul
   - A map event's banner stays on screen 3 seconds longer, so its note can be read
@@ -239,14 +264,14 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - A Hex Flask that aims itself (with auto-aim, or taken from a level-up) follows the enemy it was thrown at and lands on it, instead of missing one that walked on
   - The gold chest no longer has a pale circle around it
 
-### Version 0.5.15a
+### Version 0.5.15a (M1)
 - **New Features**:
   - Bosses and mini bosses on every level attack about 40% more often, with warnings as long as before
   - Every boss and mini boss acts its fight out: it walks with a stride, roars as it arrives and when enraged, raises its arms or weapon before a slam and brings it down on the blow, and lifts its hands to cast its spells
   - A stampede is a bigger herd of 70 in a lane almost twice as wide, and its warning arrows show how wide it is
   - The chest under a chest's rewards glows and rattles while the first reward spins, then bursts open in a spray of light
 
-### Version 0.5.14a
+### Version 0.5.14a (M1)
 - **New Features**:
   - Every level now sends the same crowd, about 30% smaller in both Survival and Waves. Later levels are harder because their enemies have more health and hit harder, not because there are more of them, so the game runs lighter on phones
   - Levelling up takes less XP and coins drop more often, making up for the smaller crowd
@@ -259,7 +284,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - Tapping to skip a chest's rewards on a phone no longer brings up the movement stick
   - On a phone with a notch or camera hole, the ribbon naming a picked upgrade sits centred under its card
 
-### Version 0.5.13a
+### Version 0.5.13a (M1)
 - **New Features**:
   - Mini bosses: two on every level come before its boss, at 5 and 10 minutes in Survival and after waves 3 and 6 in Waves mode. The Graveyard has the Gravedigger and the Headless Knight, the Crypt the Bell-Ringer and the Lantern Keeper, the Dunes the Scarab King and the High Vizier, each with its own look and attacks
   - As a mini boss arrives the crowd is cleared and its health bar comes up; the run's clock waits until it falls. It leaves a gold chest of 5 rewards
@@ -271,7 +296,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - The Hunter draws his bow after each shot instead of before it, and the arrow on his bow no longer blinks out and back. The Shade and the Blood Witch's attacks are timed the same way
   - The kill count stays on one line on a phone, however many kills
 
-### Version 0.5.12a
+### Version 0.5.12a (M1)
 - **New Features**:
   - The Blood Moon is new: for half a minute every enemy moves faster, and a shaft of moonlight falls on a pool near you. Standing in it heals you and doubles your damage, and it moves on every few seconds
   - A stampede now charges three times, ten seconds apart, each time from a different side
@@ -285,7 +310,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - A stampede's warning arrows no longer cover the level-up cards and their reroll buttons
   - A stampede's runners come in from out of sight and run over you, hurting you as they pass, instead of bumping into you
 
-### Version 0.5.11a
+### Version 0.5.11a (M1)
 - **New Features**:
   - Elites drop treasure chests: the first elite of a run always, later ones 1 in 3. A bronze, silver or gold chest holds 1, 3 or 5 rewards that spin in one by one, then fly to where they show: coins, a free level, XP, a full heal, Blood Rage, a reroll or a throwable
   - Map events break up a run: the Blood Moon (twice the enemies and twice the XP), a stampede of the level's swarm across the screen, and Rising Graves, where for half a minute rings of graves open around you and erupt
@@ -298,7 +323,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - An achievement's coins no longer count towards what the run earned; they still go into your total
   - The Hunter's longbow is weaker at its top levels: smaller explosions, and the evolved bow fires 3 arrows that pierce 3 enemies
 
-### Version 0.5.10a
+### Version 0.5.10a (M1)
 - **New Features**:
   - A war horn sounds as each wave starts in Waves mode
   - A cleared wave is celebrated first, with its own sound, while its crystals and coins fly to you; the level-up cards come after
@@ -311,7 +336,7 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
   - The end screen explains a run's coins right beside its coin total
   - On a phone the boss's health bar no longer covers the level-up cards
 
-### Version 0.5.9a
+### Version 0.5.9a (M1)
 - **New Features**:
   - Bloodfallen speaks seven languages: English, Bosnian, German, French, Spanish, Russian and Turkish. Pick one with Language in the main menu's OPTIONS; the first start uses your device's language
   - Every screen, card, hero, weapon, level, tip and achievement is translated, and the level-up cards write their names in your language
