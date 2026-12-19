@@ -11,6 +11,21 @@ Bloodfallen is a top-down, rogue-lite game. We're in the early stages, and your 
 - **Testing**: Your role as a tester is invaluable. We encourage you to play, break, and report back to help us improve.
 
 ## Patch Notes
+### Version 0.5.39a (M1)
+- **New Features**:
+  - Evolutions are recipes to discover: level-up cards and the pause screen say Unknown recipe until you have made that evolution once, in any run
+  - COLLECTION shows the weapon and the passive of every recipe you know
+  - Six new passives: Grit, Precision, Focus, Fury, Momentum and Lodestone. Every weapon now has a passive of its own to evolve with
+  - The Warhammer evolves with Grit, and each mastery weapon with its own new passive, which is offered only while you carry that weapon
+  - Every level-up needs about a fifth more XP, on every level and in both modes
+  - Achievements pay far fewer coins, and only the hardest pay moon shards, 1 or 2 each. What you already earned stays yours
+  - The ACHIEVEMENTS screen shows the coin icon beside the coins
+  - Claimed days in DAILY REWARD say CLAIMED
+- **Bug Fixes**:
+  - In online co-op, the friend who joined sees the path of every charge and the rings of every slam, not only near the middle of the map
+  - Health potions on the ground no longer cover enemies
+  - The biggest XP crystal is violet instead of red, so it no longer looks like a moon shard
+
 ### Version 0.5.38a (M1)
 - **New Features**:
   - Moon shards, a new rare currency: earn them by winning on Normal or Hard, from the hardest achievements and from daily rewards
